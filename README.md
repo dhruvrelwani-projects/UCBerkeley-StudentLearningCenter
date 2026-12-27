@@ -39,7 +39,7 @@ Link to App Writer Match Page Screenshot: https://screenshot.net/4mj4vfw
 ## Additional Directions
 
 Directions to get the app running:
-1) The app should be cloned from GitHub using the appropriate link: https://github.com/junomorey/slc-app
+1) The app should be cloned from GitHub using the appropriate link: https://github.com/dhruvrelwani-projects/UCBerkeley-StudentLearningCenter
 2) After installing the correct gems, run "bundle install --without production"
 3) Next, if it is your first time cloaning the app "rake db:setup" to setup the database, otherwise run "rake db:reset" to reset the database
 4) Run "rake db:test:prepare" to set up the test database
