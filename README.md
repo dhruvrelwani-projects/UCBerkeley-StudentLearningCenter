@@ -1,11 +1,11 @@
 # SLC Learning Center Part 1 (Group 6)
 
 ## Dev Team Members
-* Lexie Polevoi
+* Dhruv Relwani
 * Juno Morey
 * James Scott Truitt
 * Connor Votroubek
-* Dhruv Relwani
+* Lexie Polevoi
 
 ## Development Status
 
