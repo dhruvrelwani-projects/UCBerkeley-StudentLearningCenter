@@ -1,4 +1,4 @@
-# SLC Learning Center Part 1 (Group 6)
+# UC Berkeley Student Learning Center (SLC) Part 1 (Group 6)
 
 ## Dev Team Members
 * Dhruv Relwani
