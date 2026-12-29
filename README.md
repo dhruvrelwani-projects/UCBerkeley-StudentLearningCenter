@@ -7,6 +7,8 @@
 * Connor Votroubek
 * Lexie Polevoi
 
+<img width="447" height="98" alt="image" src="https://github.com/user-attachments/assets/d8df929e-b3a0-4412-9365-6ebd389b348f" />
+
 ## Development Status
 
 CodeClimate GPA Badge: <a href="https://codeclimate.com/github/junomorey/slc-app"><img src="https://codeclimate.com/github/rails/rails/badges/gpa.svg"/></a>
